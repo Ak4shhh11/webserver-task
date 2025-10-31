@@ -1,0 +1,11 @@
+{
+  "name": "webserver-task",
+  "version": "1.0.0",
+  "description": "Tugas Web Server - menampilkan data dan grouping",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Daffa",
+  "license": "MIT"
+}
